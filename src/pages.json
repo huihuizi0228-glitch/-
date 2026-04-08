@@ -1,0 +1,151 @@
+{
+  "pages": [
+    {
+      "path": "pages/dashboard/index",
+      "style": {
+        "navigationBarTitleText": "数据总览"
+      }
+    },
+    {
+      "path": "pages/wardrobe/index",
+      "style": {
+        "navigationBarTitleText": "我的衣橱"
+      }
+    },
+    {
+      "path": "pages/outfits/index",
+      "style": {
+        "navigationBarTitleText": "搭配方案"
+      }
+    },
+    {
+      "path": "pages/profile/index",
+      "style": {
+        "navigationBarTitleText": "我的"
+      }
+    },
+    {
+      "path": "pages/wardrobe/detail",
+      "style": {
+        "navigationBarTitleText": "衣物详情"
+      }
+    },
+    {
+      "path": "pages/wardrobe/add",
+      "style": {
+        "navigationBarTitleText": "添加衣物"
+      }
+    },
+    {
+      "path": "pages/wardrobe/edit",
+      "style": {
+        "navigationBarTitleText": "编辑衣物"
+      }
+    },
+    {
+      "path": "pages/categories/index",
+      "style": {
+        "navigationBarTitleText": "分类管理"
+      }
+    },
+    {
+      "path": "pages/outfits/detail",
+      "style": {
+        "navigationBarTitleText": "搭配详情"
+      }
+    },
+    {
+      "path": "pages/outfits/add",
+      "style": {
+        "navigationBarTitleText": "创建搭配"
+      }
+    },
+    {
+      "path": "pages/outfits/edit",
+      "style": {
+        "navigationBarTitleText": "编辑搭配"
+      }
+    },
+    {
+      "path": "pages/stats/index",
+      "style": {
+        "navigationBarTitleText": "百搭排行"
+      }
+    },
+    {
+      "path": "pages/charts/index",
+      "style": {
+        "navigationBarTitleText": "图表分析"
+      }
+    },
+    {
+      "path": "pages/recycle/index",
+      "style": {
+        "navigationBarTitleText": "回收站"
+      }
+    },
+    {
+      "path": "pages/data/index",
+      "style": {
+        "navigationBarTitleText": "数据管理"
+      }
+    },
+    {
+      "path": "pages/calendar/index",
+      "style": {
+        "navigationBarTitleText": "穿搭日历"
+      }
+    },
+    {
+      "path": "pages/calendar/record",
+      "style": {
+        "navigationBarTitleText": "记录穿搭"
+      }
+    },
+    {
+      "path": "pages/calendar/stats",
+      "style": {
+        "navigationBarTitleText": "穿着统计"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "white",
+    "navigationBarTitleText": "智能衣橱",
+    "navigationBarBackgroundColor": "#3d3040",
+    "backgroundColor": "#faf6f9",
+    "backgroundTextStyle": "dark"
+  },
+  "tabBar": {
+    "color": "#8a7e8d",
+    "selectedColor": "#e8a0bf",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "white",
+    "list": [
+      {
+        "pagePath": "pages/dashboard/index",
+        "text": "总览",
+        "iconPath": "static/tab/dashboard.png",
+        "selectedIconPath": "static/tab/dashboard-active.png"
+      },
+      {
+        "pagePath": "pages/wardrobe/index",
+        "text": "衣橱",
+        "iconPath": "static/tab/wardrobe.png",
+        "selectedIconPath": "static/tab/wardrobe-active.png"
+      },
+      {
+        "pagePath": "pages/outfits/index",
+        "text": "搭配",
+        "iconPath": "static/tab/outfits.png",
+        "selectedIconPath": "static/tab/outfits-active.png"
+      },
+      {
+        "pagePath": "pages/profile/index",
+        "text": "我的",
+        "iconPath": "static/tab/profile.png",
+        "selectedIconPath": "static/tab/profile-active.png"
+      }
+    ]
+  }
+}

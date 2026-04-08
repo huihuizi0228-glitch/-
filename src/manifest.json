@@ -1,0 +1,37 @@
+{
+  "name": "智能衣橱",
+  "appid": "",
+  "description": "个人衣橱管理工具，记录衣物、搭配方案、消费分析",
+  "versionName": "1.0.0",
+  "versionCode": "100",
+  "transformPx": false,
+  "app-plus": {
+    "usingComponents": true,
+    "splashscreen": {
+      "alwaysShowBeforeRender": true,
+      "waiting": true,
+      "autoclose": true,
+      "delay": 0
+    }
+  },
+  "mp-weixin": {
+    "appid": "",
+    "setting": {
+      "urlCheck": false,
+      "es6": true,
+      "postcss": true,
+      "minified": true
+    },
+    "usingComponents": true,
+    "permission": {},
+    "optimization": {
+      "subPackages": true
+    }
+  },
+  "h5": {
+    "title": "智能衣橱",
+    "router": {
+      "mode": "hash"
+    }
+  }
+}
